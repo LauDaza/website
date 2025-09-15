@@ -1,0 +1,139 @@
+.contact,
+.contact * {
+  box-sizing: border-box;
+}
+.contact {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.laura-andrea-murgas-daza {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  position: absolute;
+  left: 80px;
+  top: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-1 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 997px;
+  top: 31px;
+}
+.home {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-2 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 1116px;
+  top: 31px;
+}
+.about {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-3 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 1237px;
+  top: 31px;
+}
+.contact2 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.contact-information {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  left: 91px;
+  top: 253px;
+  width: 629px;
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.laura-daza-university-of-maryland-fall-2025 {
+  color: #000000;
+  text-align: center;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 493px;
+  top: 987px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-us-for-any-questions-or-concerns-laura-daza-lamdaza-umd-edu-professor-contact-paul-t-shapiro-pshapiro-umd-edu-teaching-assistants-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu {
+  color: #000000;
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 629px);
+  top: 365px;
+  width: 727px;
+  height: 496px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.contact-us-for-any-questions-or-concerns-laura-daza-lamdaza-umd-edu-professor-contact-paul-t-shapiro-pshapiro-umd-edu-teaching-assistants-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu-span {
+  font-family: "Inika-Regular", sans-serif;
+}
+.contact-us-for-any-questions-or-concerns-laura-daza-lamdaza-umd-edu-professor-contact-paul-t-shapiro-pshapiro-umd-edu-teaching-assistants-contact-abhi-gupta-agupta-09-umd-edu-samiha-meah-smeah-umd-edu-zam-mozumder-zam-umd-edu-span2 {
+  font-family: "Inika-Bold", sans-serif;
+  font-weight: 700;
+}

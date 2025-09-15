@@ -1,0 +1,195 @@
+.about,
+.about * {
+  box-sizing: border-box;
+}
+.about {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.laura-andrea-murgas-daza {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  position: absolute;
+  left: 80px;
+  top: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-1 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 997px;
+  top: 31px;
+}
+.home {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-2 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 1116px;
+  top: 31px;
+}
+.about2 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-3 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 1237px;
+  top: 31px;
+}
+.contact {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.budt-748-industry-practicum {
+  color: #000000;
+  text-align: center;
+  font-family: "Inika-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  left: 91px;
+  top: 310px;
+  width: 629px;
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.laura-daza-university-of-maryland-fall-2025 {
+  color: #000000;
+  text-align: center;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 493px;
+  top: 987px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.one-of-the-classes-i-am-taking-is-industry-practicum-budt-748-where-we-partner-with-real-organizations-to-tackle-their-business-challenges-instead-of-lectures-the-course-feels-like-consulting-work-my-team-gathers-requirements-designs-solutions-and-builds-prototypes-that-a-client-could-actually-use-it-s-a-chance-to-pull-together-everything-we-ve-learned-in-the-msis-program-and-see-the-impact-outside-the-classroom {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 410px;
+  width: 1258px;
+  height: 177px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.professor-paul-t-shapiro {
+  color: #000000;
+  text-align: center;
+  font-family: "-", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 23px;
+  top: 653px;
+  width: 419px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.professor-paul-t-shapiro-span {
+  font-family: "Inika-Bold", sans-serif;
+  font-weight: 700;
+}
+.professor-paul-t-shapiro-span2 {
+  font-family: "Inika-Regular", sans-serif;
+}
+.teaching-assistants-abhi-gupta-samiha-meah-zam-mozumder {
+  color: #000000;
+  text-align: center;
+  font-family: "-", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 66px;
+  top: 706px;
+  width: 760px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.teaching-assistants-abhi-gupta-samiha-meah-zam-mozumder-span {
+  font-family: "Inika-Bold", sans-serif;
+  font-weight: 700;
+}
+.teaching-assistants-abhi-gupta-samiha-meah-zam-mozumder-span2 {
+  font-family: "Inika-Regular", sans-serif;
+}
+.semester-details-fall-2025 {
+  color: #000000;
+  text-align: center;
+  font-family: "-", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 91px;
+  top: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.semester-details-fall-2025-span {
+  font-family: "Inika-Bold", sans-serif;
+  font-weight: 700;
+}
+.semester-details-fall-2025-span2 {
+  font-family: "Inika-Regular", sans-serif;
+}

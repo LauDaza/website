@@ -1,0 +1,157 @@
+.home,
+.home * {
+  box-sizing: border-box;
+}
+.home {
+  background: #ffffff;
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.laura-andrea-murgas-daza {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  position: absolute;
+  left: 80px;
+  top: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-1 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 997px;
+  top: 31px;
+}
+.home2 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-2 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 1116px;
+  top: 31px;
+}
+.about {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-3 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 1237px;
+  top: 31px;
+}
+.contact {
+  color: #000000;
+  text-align: left;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.getting-to-know-me {
+  color: #000000;
+  text-align: center;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: 406px;
+  top: 379px;
+  width: 627px;
+  height: 59px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rectangle-1 {
+  background: #86f944;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 1px;
+  width: 146px;
+  height: 59px;
+  position: absolute;
+  left: 645px;
+  top: 753px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.get-started {
+  color: #000000;
+  text-align: center;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 658px;
+  top: 767px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.laura-daza-university-of-maryland-fall-2025 {
+  color: #000000;
+  text-align: center;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 493px;
+  top: 987px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.experienced-in-financial-operations-reconciliations-compliance-reporting-and-process-improvement-with-a-background-in-both-u-s-and-international-accounting-skilled-at-using-technology-and-data-tools-to-support-accurate-reporting-and-smarter-business-decisions {
+  color: #000000;
+  text-align: center;
+  font-family: "Inika-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 407px;
+  top: 460px;
+  width: 625px;
+  height: 184px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
